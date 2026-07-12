@@ -1,0 +1,183 @@
+
+            body{
+                margin: 0;
+                font-family: Arial, Helvetica, sans-serif;
+
+            }
+            
+            .Navbar{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background-color: #222222;
+                padding: 10px 30px;
+                gap: 200px;
+
+
+            }
+
+            .Logo img {
+                width: 50px;
+                height: 50px;
+                border-radius: 50%;
+                object-fit: cover;
+                border: 2px solid white
+                
+            }
+            .menu{
+
+                list-style: none;
+                display: flex;
+                gap: 20px;
+
+            }
+            .menu a{
+                text-decoration: none;
+                color: bisque;
+            }
+            .menu a:hover{
+                color: yellow;
+            }
+            .heros{
+                height: 100vh;
+                background-image: url(https://cdn.pixabay.com/photo/2016/11/21/06/53/beautiful-natural-image-1844362_640.jpg);
+                background-size: cover;
+                background-position:center;
+                background-repeat: no-repeat;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+
+
+            }
+            .content{
+                text-align: center;
+                color: #f4f4f4f4;
+                background: rgba(0, 0, 0, 0.516);
+                padding: 20px;
+                border-radius: 10px;
+            }
+
+            .heros span{
+                    color: magenta;
+
+
+            }
+            .heros samp{
+
+                color: blueviolet;
+            }
+
+            .service h2{
+
+                    text-align: center;
+                    color: blue;
+
+            }
+
+            .cards{
+                display: flex ;
+                justify-content: center;
+                align-items: stretch;
+                gap: 200px;
+                flex-wrap: wrap;
+
+            }  
+            .card{
+                text-align: center;
+                border: 1px solid #ccc;
+                border-radius: 15px;
+                padding: 15px;
+                background: #ffd900f4;
+                width: 800px;
+
+            }
+            .cards img{
+                width: 100%;
+                border-radius: 10px;
+                
+
+            }
+            .galeri{
+
+                padding: 100px;
+                
+            }
+            .galeri h2{
+
+                    text-align: center;
+                    color: blue;
+
+            }
+
+            .galeri-grid{
+                display: grid;
+                grid-template-columns: repeat(2,1fr);
+                gap: 100px;
+
+
+            }
+            .galeri-grid img{
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+                border-radius: 10px;
+            }
+        @media(max-width: 600px){
+
+            .Navbar{
+
+                flex-direction: column;
+                gap: 10px;
+                padding: 10px;
+
+            }
+
+            .menu{
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+
+
+
+            }
+            .menu a{
+                font-size: medium;
+
+            }
+            .heros{
+                height: auto;
+                padding: 20px;
+
+            }
+            .content{
+                padding: 15px;
+
+            }
+            .content h1{
+
+                font-size: medium;
+            }
+            .cards{
+
+                flex-direction: column;
+                align-items: center;
+            }
+            .card{
+                width: 70%;
+            }
+            .galeri-grid{
+
+                grid-template-columns: 1fr;
+                
+            }
+            .galeri-grid img{
+
+                height: 250px;
+            }
+
+            
+
+
+        }
